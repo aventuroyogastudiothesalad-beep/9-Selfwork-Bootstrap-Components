@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="it" data-bs-theme="dark">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Blog Cinema</title>
+
+    <link rel="icon" href="data:,">
+
+    <!-- css bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+    <!-- style css -->
+    <link href="./style.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- navbar (component di Bootstrap) -->
+    <nav class="navbar navbar-expand-md bg-dark fixed-top">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">Blog Cinema</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Apri il menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#">Home</a>
+                    </li>
+                    <!-- menu a tendina (dropdown) con i film -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Film</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#mufasa">Mufasa: Il Re Leone</a></li>
+                            <li><a class="dropdown-item" href="#vita-da-cani">Vita da cani</a></li>
+                            <li><a class="dropdown-item" href="#odissea">Odissea</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="#film">Tutti i film</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Chi siamo</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#">Contatti</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- header/hero section -->
+    <header class="container-fluid">
+        <div class="row vh-100 justify-content-center align-items-center">
+            <div class="col-12">
+                <h1 class="text-white text-center">Blog Cinema</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- sezione film: card di Bootstrap -->
+    <section class="container" id="film">
+        <div class="row">
+            <div class="col-12 text-white text-center my-5">
+                <h2>Tutti gli articoli</h2>
+            </div>
+
+            <!-- film 1 -->
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100" id="mufasa">
+                    <a href="https://www.rottentomatoes.com/" target="_blank">
+                        <img src="https://th.bing.com/th/id/OIP.hKjpJZLv1Xb7HclgJ_3rSwHaJ4?w=208&h=277&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top img-film" alt="locandina film Mufasa">
+                    </a>
+                    <div class="card-body">
+                        <h5 class="card-title">Mufasa: Il Re Leone</h5>
+                        <p class="card-text">Animazione - La storia di come Mufasa, un cucciolo orfano, diventa il re delle Terre del Branco.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- film 2 -->
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100" id="vita-da-cani">
+                    <a href="https://www.rottentomatoes.com/" target="_blank">
+                        <img src="https://www.bing.com/th/id/OIP.ZhME5AayDxOCp8KJ1tp0tQHaLw?w=193&h=307&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2" class="card-img-top img-film" alt="locandina film di Charlie Chaplin">
+                    </a>
+                    <div class="card-body">
+                        <h5 class="card-title">Vita da cani</h5>
+                        <p class="card-text">Commedia - Charlot, un vagabondo senza un soldo, trova un amico nel cane Scraps.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- film 3 -->
+            <div class="col-12 col-md-4 mb-4">
+                <div class="card h-100" id="odissea">
+                    <a href="https://www.rottentomatoes.com/" target="_blank">
+                        <img src="https://th.bing.com/th/id/OIP.JobzcNSaYM-pnum_vvwL5QHaLH?w=132&h=187&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" class="card-img-top img-film" alt="locandina film Odissea">
+                    </a>
+                    <div class="card-body">
+                        <h5 class="card-title">Odissea</h5>
+                        <p class="card-text">Avventura - Il lungo viaggio di Ulisse per tornare a casa dopo la guerra di Troia.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- carosello di Bootstrap -->
+    <section class="container my-5" id="in-sala">
+        <div class="row justify-content-center">
+            <div class="col-12 text-white text-center mb-4">
+                <h2>In sala questa settimana</h2>
+            </div>
+
+            <div class="col-12 col-lg-10">
+                <div id="carouselCinema" class="carousel slide" data-bs-ride="carousel" data-bs-theme="light">
+
+                    <!-- pallini in basso -->
+                    <div class="carousel-indicators">
+                        <button type="button" data-bs-target="#carouselCinema" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#carouselCinema" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                        <button type="button" data-bs-target="#carouselCinema" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                    </div>
+
+                    <!-- le slide -->
+                    <div class="carousel-inner rounded">
+                        <div class="carousel-item active">
+                            <img src="https://picsum.photos/seed/cinema1/1200/500" class="d-block w-100 img-carosello" alt="Serata di cinema all'aperto">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Cinema all'aperto</h5>
+                                <p>Ogni giovedì sera un grande classico sotto le stelle.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://picsum.photos/seed/cinema2/1200/500" class="d-block w-100 img-carosello" alt="Rassegna dedicata a Charlie Chaplin">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Rassegna Chaplin</h5>
+                                <p>I capolavori del cinema muto, restaurati.</p>
+                            </div>
+                        </div>
+                        <div class="carousel-item">
+                            <img src="https://picsum.photos/seed/cinema3/1200/500" class="d-block w-100 img-carosello" alt="Maratona di film d'avventura">
+                            <div class="carousel-caption d-none d-md-block">
+                                <h5>Maratona avventura</h5>
+                                <p>Una notte intera di viaggi, eroi e mostri leggendari.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- frecce avanti e indietro -->
+                    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCinema" data-bs-slide="prev">
+                        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Precedente</span>
+                    </button>
+                    <button class="carousel-control-next" type="button" data-bs-target="#carouselCinema" data-bs-slide="next">
+                        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                        <span class="visually-hidden">Successiva</span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ: accordion di Bootstrap -->
+    <section class="container my-5" id="faq">
+        <div class="row justify-content-center">
+            <div class="col-12 text-white text-center mb-4">
+                <h2>Domande frequenti</h2>
+            </div>
+
+            <div class="col-12 col-lg-8">
+                <div class="accordion" id="accordionFaq">
+
+                    <!-- domanda 1 (aperta all'inizio) -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="true" aria-controls="faq1">
+                                Ogni quanto pubblicate nuove recensioni?
+                            </button>
+                        </h3>
+                        <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Pubblichiamo una nuova recensione ogni settimana, di solito il venerdì, quando escono i film in sala.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- domanda 2 -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                                Posso proporre un film da recensire?
+                            </button>
+                        </h3>
+                        <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Certo! Scrivici a info@blogcinema.it con il titolo del film e lo aggiungiamo alla lista.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- domanda 3 -->
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                                Come posso scrivere per il blog?
+                            </button>
+                        </h3>
+                        <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#accordionFaq">
+                            <div class="accordion-body">
+                                Compila il modulo "Lavora con noi" qui sotto: ti ricontattiamo per una prova di scrittura.
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- form -->
+    <section class="container" id="lavora">
+        <div class="row justify-content-center">
+            <div class="col-12 text-white text-center my-5">
+                <h2>Lavora con noi</h2>
+            </div>
+
+            <div class="col-12 col-md-6 col-lg-4">
+                <form class="bg-secondary text-white rounded-4 p-5">
+
+                    <div class="mb-3">
+                        <label for="email" class="d-block mb-1">Email</label>
+                        <input type="email" id="email" class="w-100">
+                    </div>
+
+                    <div class="mb-4">
+                        <label for="password" class="d-block mb-1">Password</label>
+                        <input type="password" id="password" class="w-100">
+                    </div>
+
+                    <button type="button" class="btn-custom" data-bs-toggle="modal" data-bs-target="#grazieModal">
+                        Invia
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal di Bootstrap -->
+    <div class="modal fade" id="grazieModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content bg-dark text-white">
+                <div class="modal-header">
+                    <h5 class="modal-title">Grazie per averci contattato</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    Ti risponderemo il prima possibile.
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="container-fluid bg-secondary text-white mt-5">
+        <div class="row justify-content-around py-4">
+            <div class="col-12 col-md-3">
+                <h5>Chi siamo</h5>
+                <p>Blog Cinema di MTL - passione cinema dal 2010.</p>
+            </div>
+            <div class="col-12 col-md-3">
+                <h5>Contatti</h5>
+                <ul>
+                    <li>P.IVA: 12345678901</li>
+                    <li>Tel: 3333333333</li>
+                    <li>Email: info@blogcinema.it</li>
+                </ul>
+            </div>
+            <div class="col-12 col-md-3">
+                <h5>Social</h5>
+                <ul>
+                    <li><a href="https://www.facebook.com" target="_blank"><i class="bi bi-facebook"></i> Facebook</a></li>
+                    <li><a href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram"></i> Instagram</a></li>
+                    <li><a href="https://www.twitter.com" target="_blank"><i class="bi bi-twitter"></i> Twitter</a></li>
+                </ul>
+            </div>
+        </div>
+    </footer>
+
+    <!-- js Bootstrap (serve per navbar, carosello, accordion e modal) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</body>
+</html>

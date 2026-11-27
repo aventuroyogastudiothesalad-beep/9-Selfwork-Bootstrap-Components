@@ -1,0 +1,80 @@
+body {
+    background-color: black;
+}
+
+h1 {
+    letter-spacing: 10px;
+    font-size: 3rem;
+}
+
+/* hero section con la tua foto */
+header {
+    background-image: linear-gradient(transparent, purple, black), url(https://blog-media.but.fr/wp-content/uploads/2024/08/01-cinema-plein-air-terrasse-1024x1024.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* con la navbar fissa, sezioni e card raggiunte dai link (#film, #mufasa...) non finiscono sotto la navbar */
+section,
+.card {
+    scroll-margin-top: 70px;
+}
+
+/* locandine delle card: tutte con la forma di una locandina (2 di larghezza, 3 di altezza) */
+.img-film {
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    object-position: top;
+}
+
+/* immagini del carosello: tutte alte uguali */
+.img-carosello {
+    height: 450px;
+    object-fit: cover;
+}
+
+/* scritte del carosello leggibili anche sulle foto chiare */
+.carousel-caption {
+    background-color: rgba(0, 0, 0, 0.6);
+    border-radius: 10px;
+}
+
+/* bottone */
+.btn-custom {
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    border-radius: 5px;
+    padding: 5px 20px;
+}
+
+.btn-custom:hover {
+    background-color: white;
+    color: black;
+}
+
+/* footer */
+footer ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+footer a {
+    color: white;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: #ffc107;
+}
+
+/* telefono */
+@media screen and (max-width: 670px) {
+    h1 {
+        font-size: 2rem;
+    }
+
+    .img-carosello {
+        height: 250px;
+    }
+}
